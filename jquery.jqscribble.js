@@ -151,8 +151,8 @@ function BasicCanvasSave(imageData){window.open(imageData,'jqScribble Image');}
         }
         else $elm.append(canvas);
 
-        if(width < 2)width = settings.width;
-        if(height < 2)height = settings.height;
+        if((options && options.width) || width < 2)width = settings.width;
+        if((options && options.height) || height < 2)height = settings.height;
 
         self.blank = true;
         self.canvas = canvas;
